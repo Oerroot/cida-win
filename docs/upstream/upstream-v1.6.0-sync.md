@@ -127,7 +127,7 @@ Windows 移植此前已经包含 `473013c` 及之前的 #69–#72（首次使用
 
 **Windows 实现**：
 
-- 新增本文件与 [`docs/releases/v0.2.0-rc.7.md`](releases/v0.2.0-rc.7.md)，按 Windows 候选版风格说明同步能力、下载与验证三件套以及未签名边界。
+- 新增本文件与 [`docs/releases/v0.2.0-rc.7.md`](../releases/v0.2.0-rc.7.md)，按 Windows 候选版风格说明同步能力、下载与验证三件套以及未签名边界。
 - `README.md` 更新下载链接与版本号、功能列表、上游固定提交和文档链接；`NOTICE` 更新派生来源提交。
 - 上游网站字体子集（`website/assets/fonts`）、`Design/` 截图与视觉基线不进入 Windows 仓库；Windows 字体资源保持现有 Cida Serif / Cida Chinese Serif 与 OFL 许可文件，不新增来源不明资源。
 
@@ -165,7 +165,7 @@ Windows 移植此前已经包含 `473013c` 及之前的 #69–#72（首次使用
 
 - 同步后评审修复与定向验证：[upstream-v1.6.0-review-fixes.md](upstream-v1.6.0-review-fixes.md)
 - 上游 v1.6.0 发布说明：[Xuanwo/cida docs/releases/1.6.0.md](https://github.com/Xuanwo/cida/blob/v1.6.0/docs/releases/1.6.0.md)
-- 本轮候选版说明：[v0.2.0-rc.7](releases/v0.2.0-rc.7.md)
-- Windows 体验重构方案与范围：[windows-experience-plan.md](plans/windows-experience-plan.md)
-- 当前与历史的 Windows 验证记录：[verification.md](verification/verification.md)、[windows-experience-verification.md](verification/windows-experience-verification.md)
-- 品牌与字体来源：[NOTICE](../NOTICE)
+- 本轮候选版说明：[v0.2.0-rc.7](../releases/v0.2.0-rc.7.md)
+- Windows 体验重构方案与范围：[windows-experience-plan.md](../plans/windows-experience-plan.md)
+- 当前与历史的 Windows 验证记录：[verification.md](../verification/verification.md)、[windows-experience-verification.md](../verification/windows-experience-verification.md)
+- 品牌与字体来源：[NOTICE](../../NOTICE)
